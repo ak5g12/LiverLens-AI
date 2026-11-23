@@ -1,0 +1,160 @@
+{
+  "dataset_name": "Indian Liver Patient Dataset (ILPD)",
+  "source": "UCI Machine Learning Repository",
+  "dataset_url": "https://archive.ics.uci.edu/dataset/225/ilpd+indian+",
+  "year": 2012,
+  "sample_size": 583,
+  "features": [
+    "Age",
+    "Gender",
+    "Total_Bilirubin",
+    "Direct_Bilirubin",
+    "Alkaline_Phosphotase",
+    "Alamine_Aminotransferase",
+    "Aspartate_Aminotransferase",
+    "Total_Protiens",
+    "Albumin",
+    "Albumin_and_Globulin_Ratio"
+  ],
+  "target": "Liver Disease (1) vs Normal (0)",
+  "selected_model": "RandomForest",
+  "models_evaluated": {
+    "LogisticRegression": {
+      "accuracy": 0.7264957264957265,
+      "precision": 0.9180327868852459,
+      "recall": 0.6746987951807228,
+      "f1_score": 0.7777777777777778,
+      "roc_auc": 0.8302622253720765,
+      "confusion_matrix": [
+        [
+          29,
+          5
+        ],
+        [
+          27,
+          56
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.5178571428571429,
+          "recall": 0.8529411764705882,
+          "f1-score": 0.6444444444444445,
+          "support": 34.0
+        },
+        "1": {
+          "precision": 0.9180327868852459,
+          "recall": 0.6746987951807228,
+          "f1-score": 0.7777777777777778,
+          "support": 83.0
+        },
+        "accuracy": 0.7264957264957265,
+        "macro avg": {
+          "precision": 0.7179449648711944,
+          "recall": 0.7638199858256556,
+          "f1-score": 0.7111111111111111,
+          "support": 117.0
+        },
+        "weighted avg": {
+          "precision": 0.8017424287916092,
+          "recall": 0.7264957264957265,
+          "f1-score": 0.739031339031339,
+          "support": 117.0
+        }
+      }
+    },
+    "RandomForest": {
+      "accuracy": 0.7521367521367521,
+      "precision": 0.875,
+      "recall": 0.7590361445783133,
+      "f1_score": 0.8129032258064516,
+      "roc_auc": 0.8203401842664776,
+      "confusion_matrix": [
+        [
+          25,
+          9
+        ],
+        [
+          20,
+          63
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.5555555555555556,
+          "recall": 0.7352941176470589,
+          "f1-score": 0.6329113924050633,
+          "support": 34.0
+        },
+        "1": {
+          "precision": 0.875,
+          "recall": 0.7590361445783133,
+          "f1-score": 0.8129032258064516,
+          "support": 83.0
+        },
+        "accuracy": 0.7521367521367521,
+        "macro avg": {
+          "precision": 0.7152777777777778,
+          "recall": 0.7471651311126861,
+          "f1-score": 0.7229073091057574,
+          "support": 117.0
+        },
+        "weighted avg": {
+          "precision": 0.7821699905033238,
+          "recall": 0.7521367521367521,
+          "f1-score": 0.7605979066983558,
+          "support": 117.0
+        }
+      }
+    }
+  },
+  "feature_importances": [
+    {
+      "feature": "Alkaline_Phosphotase",
+      "importance": 0.1581
+    },
+    {
+      "feature": "Aspartate_Aminotransferase",
+      "importance": 0.1502
+    },
+    {
+      "feature": "Total_Bilirubin",
+      "importance": 0.1345
+    },
+    {
+      "feature": "Direct_Bilirubin",
+      "importance": 0.1254
+    },
+    {
+      "feature": "Alamine_Aminotransferase",
+      "importance": 0.12
+    },
+    {
+      "feature": "Age",
+      "importance": 0.1096
+    },
+    {
+      "feature": "Albumin",
+      "importance": 0.0772
+    },
+    {
+      "feature": "Total_Protiens",
+      "importance": 0.0623
+    },
+    {
+      "feature": "Albumin_and_Globulin_Ratio",
+      "importance": 0.0545
+    },
+    {
+      "feature": "Gender_Male",
+      "importance": 0.0082
+    }
+  ],
+  "limitations": [
+    "Dataset collected in Andhra Pradesh, India in 2012 with 583 records.",
+    "Class imbalance: ~71% liver disease patients vs ~29% non-liver disease controls.",
+    "Contains 4 missing values in Albumin_and_Globulin_Ratio, imputed via median.",
+    "Not clinically validated for diagnostic use; strictly for educational screening."
+  ],
+  "disclaimer": "LiverLens AI is an educational screening system and does NOT provide a medical diagnosis. Always consult a qualified healthcare provider for proper clinical evaluation."
+}
